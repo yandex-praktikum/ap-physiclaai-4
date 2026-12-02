@@ -74,7 +74,7 @@ python3 inference.py --checkpoint logs/bc_baseline/checkpoints/best.pt --model b
 ```
 
 Без локальной GPU — весь пайплайн выполняется в Colab по [`train_bc.ipynb`](train_bc.ipynb):
-[открыть в Colab](https://colab.research.google.com/github/Yandex-Practicum/ap-physiclaai-4/blob/main/train_bc.ipynb) и включить GPU-runtime (`Среда выполнения → Сменить среду выполнения → T4 GPU`).
+[открыть в Colab](https://colab.research.google.com/github/yandex-praktikum/ap-physiclaai-4/blob/main/train_bc.ipynb) и включить GPU-runtime (`Среда выполнения → Сменить среду выполнения → T4 GPU`).
 
 ## Структура проекта
 
